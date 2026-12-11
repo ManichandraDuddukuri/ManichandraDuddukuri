@@ -1,6 +1,8 @@
 # Manichandra Duddukuri
 
-### Junior AI Intern · AI/ML & Full-Stack Developer
+### AI Engineer · AI/ML & Full-Stack Developer
+
+🌐 **Portfolio:** [manichandraduddukuri.github.io](https://manichandraduddukuri.github.io)
 
 I build practical, production-oriented applications across **Artificial Intelligence, Machine Learning, automation, and full-stack development**.
 
@@ -8,7 +10,7 @@ My work spans the complete development lifecycle — from understanding requirem
 
 ## About Me
 
-- 💼 **Junior AI Intern**
+- 💼 **AI Engineer** at Freedom With AI
 - 🤖 Focused on **AI/ML, Generative AI, NLP, and intelligent automation**
 - 🌐 Strong hands-on experience with **MERN and modern full-stack development**
 - 🐍 Comfortable building backend and data workflows with **Python**
@@ -99,7 +101,7 @@ Full-Stack Engineering
  └── Cloud Deployment
 ```
 
-Currently working as a **Junior AI Intern** while continuing to build AI/ML and full-stack systems.
+Currently working as an **AI Engineer** at Freedom With AI while continuing to build AI/ML and full-stack systems.
 
 ## GitHub
 
@@ -109,6 +111,8 @@ I use GitHub to document projects, experiment with new technologies, and build r
 
 I'm open to collaborating on **AI/ML, Generative AI, automation, full-stack, and software engineering projects**.
 
+**Portfolio:** [manichandraduddukuri.github.io](https://manichandraduddukuri.github.io)  
+**LinkedIn:** [manichandraduddukuri](https://www.linkedin.com/in/manichandraduddukuri/)  
 **GitHub:** [@ManichandraDuddukuri](https://github.com/ManichandraDuddukuri)
 
 ---
